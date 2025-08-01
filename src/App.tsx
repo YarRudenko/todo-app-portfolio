@@ -1,21 +1,26 @@
-import React from 'react';
 import './App.scss';
+import { Outlet } from 'react-router-dom';
+import { Header } from './Components/Header';
+import { Footer } from './Components/Footer';
+import { useThemeState } from './stateManagers/themeState';
 
-interface Props {
-  onClick: () => void;
-  children: React.ReactNode;
-}
+import { Aside } from './Components/Aside';
+import { useAsideState } from './stateManagers/asideState';
 
-export const Provider: React.FC<Props> = React.memo(({ onClick, children }) => (
-  <button type="button" onClick={onClick}>
-    {children}
-  </button>
-));
+export const App = () => {
+  const { theme } = useThemeState();
+  const { isAsideOpen } = useAsideState();
 
-export const App: React.FC = () => {
   return (
-    <div className="starter">
-      <Provider onClick={() => ({})}>TodoList</Provider>
+    <div className={`App App--${theme}`}>
+      <Header />
+
+      {isAsideOpen && <Aside />}
+
+      <main className="section">
+        <Outlet />
+      </main>
+      <Footer />
     </div>
   );
 };

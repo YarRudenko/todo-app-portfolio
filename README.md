@@ -1,9 +1,19 @@
-# React TypeScript Starter Pack
+GROUP PROJECT
 
-To use this template click `Use this template`
+- [DEMO LINK](https://group-project-catalog.vercel.app/)
 
-### Available Scripts
+- [Figma design](https://www.figma.com/design/xMK2Dy0mfBbJJSNctmOuLW/Phone-catalog--V2--Rounded-Style-1?node-id=0-1&p=f)
 
-`Deploy` - available to deploy your application to gh-pages, to deploy the project, change the second line of code in package.json, specifically the homepage value, from "." to the repository name
-
-`SCSS Preprocessor` - available to write your styles with modern style language
+- Tech Stack:
+  React
+  TypeScript
+  SASS
+  ReactRouter
+  Context
+  Zustand
+  Locale Storage
+  REST API
+  Skeletons
+  Swiper
+  Custom Hooks
+  Adaptive layout
